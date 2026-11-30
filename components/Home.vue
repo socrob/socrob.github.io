@@ -16,8 +16,8 @@
                             <v-icon aria-hidden="true">mdi-arrow-right</v-icon>
                         </a>
                         <a
-                            href="https://irs-group.github.io/socrobwebsite/tdp/TeamDescriptionPaper2026_v2.pdf"
-                            download="TeamDescriptionPaper2026_v2.pdf"
+                            href="/tdp/TeamDescriptionPaper2027.pdf"
+                            download="TeamDescriptionPaper2027.pdf"
                             target="_blank"
                             rel="noreferrer"
                             class="home__button home__button--secondary"

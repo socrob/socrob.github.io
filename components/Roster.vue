@@ -39,10 +39,10 @@
 <script setup lang="ts">
 const teamMembers = [
     { name: "Prof. Pedro Lima", position: "Project Coordinator", image: "/team/current_members/pedroLima.jpeg" },
+    { name: "Prof. Bruno Martins", position: "Associate Professor", image: "/team/current_members/brunoMartins.jpeg" },
+    { name: "Prof. Zita Marinho", position: "Assistant Professor", image: "/team/current_members/zitaMarinho.jpeg" },
     { name: "Rodrigo Serra", position: "Team Leader", image: "/team/current_members/rodrigoSerra.jpeg" },
-    { name: "Rui Bettencourt", position: "PhD Student", image: "/team/current_members/ruiBettencourt.jpeg" },
     { name: "Afonso Certo", position: "PhD Student", image: "/team/current_members/afonsoCerto.jpeg" },
-    { name: "Rodrigo Coimbra", position: "Research Engineer", image: "/team/current_members/rodrigoCoimbra.jpeg" },
     { name: "Duarte Santos", position: "MSc Student", image: "/team/current_members/duarteSantos.jpeg" },
     { name: "Abdullah Alamer", position: "PhD Student", image: "/team/current_members/abdullahAlamer.jpeg" },
     { name: "António Morais", position: "MSc Student", image: "/team/current_members/antonioMorais.jpeg" },
@@ -52,6 +52,9 @@ const teamMembers = [
     { name: "Beatriz Pimenta", position: "MSc Student", image: "/team/current_members/beatrizPimenta.jpeg" },
     { name: "Gabriele Guidotti", position: "MSc Student", image: "/team/current_members/gabrieleGuidotti.jpeg" },
     { name: "Igor Ponomarov", position: "MSc Student", image: "/team/current_members/igorPonomarov.jpeg" },
+    { name: "Pedro Pereira", position: "MSc Student", image: "/team/current_members/pedroPereira.jpeg" },
+    { name: "Marcelo Rother", position: "MSc Student", image: "/team/current_members/marceloRother.jpeg" },
+    { name: "Pedro Alverinho", position: "MSc Student", image: "/team/robotMale.jpg" },
 ]
 </script>
 
