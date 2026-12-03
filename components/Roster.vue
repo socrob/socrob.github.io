@@ -54,7 +54,7 @@ const teamMembers = [
     { name: "Igor Ponomarov", position: "MSc Student", image: "/team/current_members/igorPonomarov.jpeg" },
     { name: "Pedro Pereira", position: "MSc Student", image: "/team/current_members/pedroPereira.jpeg" },
     { name: "Marcelo Rother", position: "MSc Student", image: "/team/current_members/marceloRother.jpeg" },
-    { name: "Pedro Alverinho", position: "MSc Student", image: "/team/robotMale.jpg" },
+    { name: "Pedro Alveirinho", position: "MSc Student", image: "/team/current_members/pedroAlveirinho.jpeg" },
 ]
 </script>
 
